@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import StaggeredMenu from "@/components/ui/StaggeredMenu";
+import Image from "next/image";
 
 export default function Staggernavbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -21,11 +22,12 @@ export default function Staggernavbar() {
 
     return (
         <div
-             style={{
+            style={{
                 height: isMenuOpen ? "100vh" : "1px",
                 background: "transparent"
             }}
         >
+
             <StaggeredMenu
                 position="right"
                 items={menuItems}
@@ -36,9 +38,9 @@ export default function Staggernavbar() {
                 openMenuButtonColor="#1c1c1c"
                 changeMenuColorOnOpen={true}
                 colors={["#B19EEF", "#5227FF"]}
-                logoUrl="/path-to-your-logo.svg"
+                logoUrl="/logo/logo.png"
                 accentColor="#ff6b6b"
-                onMenuOpen={() => setIsMenuOpen(true)}
+                onMenuOpen={() => setIsMenuOpen(false)}
                 onMenuClose={() => setIsMenuOpen(false)}
                 className="w-full overflow-hidden transition-all duration-500 ease-in-out"
             />

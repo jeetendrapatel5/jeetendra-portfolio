@@ -5,7 +5,7 @@ import { Button } from "../ui/button"
 
 export default function About() {
     return (
-        <div className="relative flex w-auto px-15 h-screen my-20">
+        <div className="relative flex w-auto px-15 h-full my-20">
             <div className="about-left w-230 mt-25 z-30 mix-blend-difference text-white flex items-center leading-tight tracking-tight [word-spacing:0.2em] flex-col items-start">
                 <h1 className="text-[50px]">I’m Jeetendra Patel a Full-Stack Developer who builds fast, scalable, and immersive digital experiences where creativity meets engineering precision. While most developers focus on writing code, I focus on solving real business problems with smart, high-impact solutions.</h1>
                     <div className="button-div">
